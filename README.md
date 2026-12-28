@@ -141,3 +141,23 @@ This project is intended to demonstrate practical understanding of:
 
 **CloudGuard**  
 Cloud Security | Identity & Access Management | Docker | AWS
+
+## Application Screenshots
+
+### Security Overview
+![Security Overview](screenshots/security-overview.webp.png)
+
+### Identity & Users
+![Identity and Users](screenshots/identity-and-users.webp.png)
+
+### Roles & Permissions
+![Roles and Permissions](screenshots/roles-and-permissions.webp.png)
+
+### Security Policies
+![Security Policies](screenshots/security-policies.webp.png)
+
+### Audit Events
+![Audit Events](screenshots/audit-events.webp.png)
+
+### Risk Assessment
+![Risk Assessment](screenshots/risk-assessment.webp.png)
