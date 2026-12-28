@@ -7,3 +7,5 @@ SQLAlchemy
 psycopg[binary]
 alembic
 pytest
+# Starlette TestClient compatibility
+httpx2

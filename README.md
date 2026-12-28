@@ -141,11 +141,3 @@ This project is intended to demonstrate practical understanding of:
 
 **CloudGuard**  
 Cloud Security | Identity & Access Management | Docker | AWS
-
-
-
-
-
-
-
-
